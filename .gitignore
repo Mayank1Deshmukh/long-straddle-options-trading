@@ -1,0 +1,28 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# next.js local build outputs
+/.next/
+/out/
+
+# production build artifacts
+/build
+
+# debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local environment variables (CRITICAL SECRETS)
+.env*.local
+.env
+.vercel
+
+# system files
+.DS_Store
+*.pem

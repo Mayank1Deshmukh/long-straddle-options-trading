@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Sora:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Sora', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+
+  --color-navy-950: #0b1120;
+  --color-navy-900: #0f172a;
+  --color-navy-800: #0c1e35;
+  --color-navy-700: #0e2a4a;
+  --color-navy-600: #1e293b;
+  --color-navy-500: #1e4a7a;
+  --color-navy-400: #1d5fa3;
+
+  --color-cyan-100: #bae6fd;
+  --color-cyan-300: #38bdf8;
+  --color-cyan-400: #22d3ee;
+
+  --border-radius-2xl: 16px;
+  --border-radius-3xl: 20px;
+
+  --animate-fade-in: fade-in 0.4s ease-out both;
+  --animate-spin-fast: spin-fast 0.8s linear infinite;
+  --animate-pulse-slow: pulse-slow 1.5s ease-in-out infinite;
+
+  @keyframes fade-in {
+    0%   { opacity: 0; transform: translateY(8px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes spin-fast {
+    to { transform: rotate(360deg); }
+  }
+  @keyframes pulse-slow {
+    0%, 100% { opacity: 0.5; }
+    50%       { opacity: 1; }
+  }
+}
+
+@layer base {
+  body {
+    background-color: #0b1120;
+    color: #e2e8f0;
+    font-family: 'Sora', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  .font-data {
+    font-family: 'DM Mono', monospace;
+  }
+}
